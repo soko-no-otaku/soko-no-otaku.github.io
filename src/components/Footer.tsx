@@ -2,7 +2,7 @@ import React from "react";
 
 const Footer: React.FC = () => {
   return (
-    <footer style={{ marginTop: "4rem", textAlign: "center" }}>
+    <footer style={{ marginTop: "2rem", textAlign: "center" }}>
       <p
         style={{
           marginBottom: "1.5rem",

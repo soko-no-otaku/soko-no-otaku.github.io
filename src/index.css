@@ -4,7 +4,7 @@
   --color-pink: #ff00cc;
   --color-gray: #999999;
   --font-pixel: "Press Start 2P", cursive;
-  --border-width: 6px;
+  --border-width: 4px;
 
   font-family: var(--font-pixel);
   line-height: 1.5;
@@ -36,8 +36,8 @@ body {
 .pixel-box {
   background-color: var(--color-black);
   border: var(--border-width) solid var(--color-white);
-  padding: 3rem;
-  margin: 1.5rem;
+  padding: 1.5rem;
+  margin: 0.75rem;
   max-width: 480px;
   width: 100%;
 }
@@ -58,7 +58,7 @@ body {
   background-color: var(--color-black);
   color: var(--color-white);
   border: var(--border-width) solid var(--color-white);
-  padding: 1rem 2rem;
+  padding: 0.6rem 2rem;
   font-family: var(--font-pixel);
   text-transform: uppercase;
   cursor: pointer;
@@ -93,35 +93,35 @@ body {
 
 @media (max-width: 480px) {
   .pixel-box {
-    padding: 1.5rem;
-    margin: 1rem;
+    padding: 0.75rem;
+    margin: 0.5rem;
     width: auto;
   }
 
   .pixel-btn {
-    padding: 1rem 1rem;
-    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
   }
 
   .profile-box {
-    padding: 1rem !important;
-    gap: 1rem !important;
+    padding: 0.75rem !important;
+    gap: 0.75rem !important;
   }
 
   .profile-header {
-    font-size: 0.8rem;
+    font-size: 0.7rem;
   }
 
   .profile-stats {
-    gap: 1rem !important;
+    gap: 0.75rem !important;
   }
 
   .profile-avatar {
-    width: 60px !important;
-    height: 60px !important;
+    width: 50px !important;
+    height: 50px !important;
   }
 
   .profile-avatar span {
-    font-size: 1.5rem !important;
+    font-size: 1.2rem !important;
   }
 }
