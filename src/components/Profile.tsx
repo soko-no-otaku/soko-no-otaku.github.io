@@ -2,16 +2,16 @@ import React from "react";
 
 const Profile: React.FC = () => {
   return (
-    <div className="profile-container" style={{ marginBottom: "2rem" }}>
+    <div className="profile-container" style={{ marginBottom: "1rem" }}>
       <div
         className="profile-box"
         style={{
-          border: "4px solid var(--color-white)",
+          border: "var(--border-width) solid var(--color-white)",
           padding: "1.5rem",
-          marginBottom: "2rem",
+          marginBottom: "1rem",
           display: "flex",
           flexDirection: "column",
-          gap: "1.5rem",
+          gap: "1rem",
         }}
       >
         <div
@@ -20,7 +20,7 @@ const Profile: React.FC = () => {
             display: "flex",
             justifyContent: "space-between",
             borderBottom: "2px dashed var(--color-gray)",
-            paddingBottom: "1rem",
+            paddingBottom: "0.6rem",
           }}
         >
           <span>

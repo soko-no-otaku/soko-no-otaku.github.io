@@ -41,7 +41,7 @@ const LinkList: React.FC = () => {
         style={{
           display: "flex",
           flexDirection: "column",
-          gap: "1.5rem",
+          gap: "0.75rem",
           width: "100%",
           maxWidth: "400px",
           margin: "0 auto",

@@ -7,7 +7,7 @@ function App() {
     <div
       className="container"
       style={{
-        padding: "2rem",
+        padding: "1rem",
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
