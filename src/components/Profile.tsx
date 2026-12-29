@@ -55,7 +55,7 @@ const Profile: React.FC = () => {
           >
             <div style={{ display: "flex", justifyContent: "space-between" }}>
               <span>LV:</span>
-              <span>30</span>
+              <span>30+</span>
             </div>
             <div style={{ display: "flex", justifyContent: "space-between" }}>
               <span>JOB:</span>
