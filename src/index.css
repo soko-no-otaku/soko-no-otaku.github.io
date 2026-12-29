@@ -66,6 +66,18 @@ body {
   transition: all 0.1s;
 }
 
+.command-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.command-icon {
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
 .link-account {
   font-size: 0.7rem;
   color: var(--color-gray);
